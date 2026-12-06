@@ -7,25 +7,6 @@
 
 ---
 
-### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
-
-<a href="https://github.com/Nirav-exe/kursor"><img src="assets/kursor-card.svg" alt="Kursor: one native Mac app for a gaming keyboard and mouse" width="100%"></a>
-
-**[Kursor](https://github.com/Nirav-exe/kursor)** replaces Logitech G HUB and a Windows-only keyboard app with one
-small menu bar app for my EvoFox Ronin keyboard and Logitech G502 mouse.
-
-- Speaks three USB protocols itself: Evision keyboards, Logitech HID++ 2.0 and HID LampArray (Dynamic Lighting).
-- Turns whatever the Mac is playing into an equaliser across the keys, through a Core Audio tap. Nothing is recorded.
-- One click switches both devices between Coding, Gaming and Music profiles, or the front app does it for you.
-- No network code at all, 83 unit tests, CI on every push.
-- Next up: macros and button mapping.
-
-**Built with**<br>
-**app** `Swift 6` `SwiftUI` `AppKit` `Liquid Glass` `SwiftPM` `XCTest`<br>
-**hardware** `IOKit HID` `HID++ 2.0` `HID LampArray` `report descriptors`<br>
-**sound** `Core Audio` `Accelerate / vDSP`<br>
-**shipping** `Git` `GitHub Actions` `code signing` `Make`
-
 ### <img src="assets/icons/scroll.svg" width="22" height="22" align="top"> Built: nirav.blog
 
 **[nirav.blog](https://nirav.blog)** is my blog, and it's finished. It's where I write down things I learned while
@@ -49,12 +30,24 @@ review of the iPhone 17 and its A19 chip. The code stays private, so here's how 
 
 **Built with** `Hugo` `Go templates` `Markdown` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
 
-### <img src="assets/icons/shield.svg" width="22" height="22" align="top"> How I build
+### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
 
-- **I build what I use.** Kursor runs my own keyboard and mouse.
-- **Tested means tested.** If a device hasn't been tried on real hardware, the README says so.
-- **Private by default.** My apps don't phone home: no analytics, no trackers.
-- **Gentle on hardware.** Writes that wear a device's memory are rate-limited.
+<img src="assets/kursor-card.svg" alt="Kursor: one native Mac app for a gaming keyboard and mouse" width="100%">
+
+**Kursor** replaces Logitech G HUB and a Windows-only keyboard app with one
+small menu bar app for my EvoFox Ronin keyboard and Logitech G502 mouse.
+
+- Speaks three USB protocols itself: Evision keyboards, Logitech HID++ 2.0 and HID LampArray (Dynamic Lighting).
+- Turns whatever the Mac is playing into an equaliser across the keys, through a Core Audio tap. Nothing is recorded.
+- One click switches both devices between Coding, Gaming and Music profiles, or the front app does it for you.
+- No network code at all, 83 unit tests, CI on every push.
+- Next up: macros and button mapping.
+
+**Working on**<br>
+**app** `Swift 6` `SwiftUI` `AppKit` `Liquid Glass` `SwiftPM` `XCTest`<br>
+**hardware** `IOKit HID` `HID++ 2.0` `HID LampArray` `report descriptors`<br>
+**sound** `Core Audio` `Accelerate / vDSP`<br>
+**shipping** `Git` `GitHub Actions` `code signing` `Make`
 
 ### <img src="assets/icons/coffee.svg" width="22" height="22" align="top"> Support
 
