@@ -26,7 +26,7 @@ review of the iPhone 17 and its A19 chip. The code stays private, so here's how 
 - **Small touches.** Dark and light themes that load without a flash, a header that tucks away when you stop moving,
   and an easter egg if you click my name.
 - **Static and locked down.** Cloudflare Pages publishes it from GitHub on every push. Strict security headers (a
-  content security policy, HSTS, no framing) and no framework: about 700 lines of plain JavaScript and 650 of CSS.
+  content security policy, HSTS, no framing.
 
 **Built with** `Hugo` `Go templates` `HTML` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
 
