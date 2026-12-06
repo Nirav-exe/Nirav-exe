@@ -1,9 +1,9 @@
-<h2 align="center">Hi, I'm Nirav 👋</h2>
+## Nirav Niyaran
 
-<p align="center">
-  I'm just getting started. I make small, native Mac apps in Swift,<br>
-  and I like figuring out how my hardware works, all the way down to the USB reports.
-</p>
+Video editor, now learning to build software.
+
+I started editing in DaVinci Resolve at 19 and spent a year in content moderation. Recently I started making
+things of my own: a blog to write down what I learn, and a Mac app for my keyboard and mouse.
 
 ---
 
@@ -55,4 +55,4 @@ If something I made saves you a vendor app, a coffee keeps me building.
 
 <a href="https://buymeacoffee.com/niravniyarb"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
-<p align="center"><sub>always plugging something in · say hi on GitHub or at <a href="https://nirav.blog">nirav.blog</a></sub></p>
+<sub>Things I learned, while figuring it all out · <a href="https://nirav.blog">nirav.blog</a></sub>
