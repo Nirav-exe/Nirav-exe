@@ -3,7 +3,7 @@
 Video editor, now learning to build software.
 
 I started editing in DaVinci Resolve at 19 and spent a year in content moderation. Recently I started making
-things of my own: a blog to write down what I learn, and a Mac app for my keyboard and mouse.
+things of my own: a blog to write down what I learn, and working on a Mac app for my keyboard and mouse.
 
 ---
 
