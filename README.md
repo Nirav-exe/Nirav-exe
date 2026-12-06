@@ -28,7 +28,7 @@ review of the iPhone 17 and its A19 chip. The code stays private, so here's how 
 - **Static and locked down.** Cloudflare Pages publishes it from GitHub on every push. Strict security headers (a
   content security policy, HSTS, no framing) and no framework: about 700 lines of plain JavaScript and 650 of CSS.
 
-**Built with** `Hugo` `Go templates` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
+**Built with** `Hugo` `Go templates` `HTML` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
 
 ### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
 
