@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Kursor: one native Mac app for a gaming keyboard and mouse">
+  <title>Kursor</title>
+  <style>
+    .hud { font: 600 16px ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 4px; fill: #8D97A8; }
+    .tag { font: 500 25px ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #C9D1DC; }
+    .cap { font: 800 54px ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .title { font: 800 40px ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .body { font: 500 18px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #C9D1DC; }
+    .chip { font: 700 13px ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #E8ECF2; }
+    .live { animation: blink 1.8s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .live { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="900" height="230" rx="26"/></clipPath>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045"/><circle r="1.2" fill="#FFFFFF" fill-opacity="0.10"/></pattern>
+    <radialGradient id="glowRed" cx="120" cy="20" r="405" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF4D54" stop-opacity="0.32"/><stop offset="1" stop-color="#FF4D54" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowBlue" cx="800" cy="230" r="432" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4285FF" stop-opacity="0.34"/><stop offset="1" stop-color="#4285FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="strip" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF6B4A"/><stop offset="0.33" stop-color="#FFC23D"/><stop offset="0.66" stop-color="#35D49A"/><stop offset="1" stop-color="#4285FF"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.45"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/></linearGradient>
+    
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B9BFF"/><stop offset="1" stop-color="#2B4FE6"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.28"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6ECFF"/></linearGradient>
+    <rect id="kbar" x="282" y="262" width="128" height="500" rx="40"/>
+    <path id="dart" d="M446 512 L752 262 L590 512 L752 762 Z"/>
+    <clipPath id="barClip"><use href="#kbar"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="230" fill="#0A0D12"/>
+    <rect width="900" height="230" fill="url(#glowRed)"/>
+    <rect width="900" height="230" fill="url(#glowBlue)"/>
+    <rect width="900" height="230" fill="url(#grid)"/>
+    <rect y="224" width="900" height="6" fill="url(#strip)" opacity="0.9"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="228.5" rx="25.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <svg x="36" y="36" width="170" height="170" viewBox="0 0 1024 1024">
+    <rect x="100" y="112" width="824" height="824" rx="185" fill="#000" opacity="0.30"/>
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#tile)"/>
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#sheen)"/>
+    <rect x="102" y="102" width="820" height="820" rx="183" fill="none" stroke="#fff" stroke-opacity="0.22" stroke-width="4"/>
+    <g transform="translate(16 22)" fill="#0E1A8A" fill-opacity="0.35" stroke="#0E1A8A" stroke-opacity="0.35" stroke-width="34" stroke-linejoin="round"><use href="#kbar"/><use href="#dart"/></g>
+    <use href="#kbar" fill="url(#body)"/>
+    <g clip-path="url(#barClip)"><rect x="270" y="590" width="160" height="40" fill="#FF6B4A"/><rect x="270" y="648" width="160" height="40" fill="#FFC23D"/><rect x="270" y="706" width="160" height="40" fill="#35D49A"/></g>
+    <use href="#kbar" fill="none" stroke="#151A3D" stroke-width="34"/>
+    <rect x="312" y="300" width="26" height="190" rx="13" fill="#fff"/>
+    <use href="#dart" fill="url(#body)"/>
+    <use href="#dart" fill="none" stroke="#151A3D" stroke-width="34" stroke-linejoin="round"/>
+    <path d="M510 494 L690 344 L610 466 Z" fill="#fff"/>
+  </svg>
+  <text class="hud" x="236" y="58" style="font-size:13px;letter-spacing:3px">MACOS · MENU BAR APP</text>
+  <circle class="live" cx="826" cy="53" r="5" fill="#4BE08A"/>
+  <text class="hud" x="814" y="58" text-anchor="end" style="font-size:12px;letter-spacing:2px;fill:#4BE08A">ACTIVE</text>
+  <text class="title" x="234" y="102">Kursor</text>
+  <text class="body" x="236" y="134">RGB, music-reactive lights, DPI and one-click profiles for my</text>
+  <text class="body" x="236" y="157">keyboard and mouse. Replaces two vendor apps. No network.</text>
+  <rect x="236" y="178" width="97" height="30" rx="15" fill="#FF4D54" fill-opacity="0.16" stroke="url(#rim)" stroke-width="1"/><text class="chip" x="285" y="198" text-anchor="middle">Swift 6</text><rect x="343.2" y="178" width="97" height="30" rx="15" fill="#E2508F" fill-opacity="0.16" stroke="url(#rim)" stroke-width="1"/><text class="chip" x="392" y="198" text-anchor="middle">SwiftUI</text><rect x="450.4" y="178" width="116" height="30" rx="15" fill="#9B5CFF" fill-opacity="0.16" stroke="url(#rim)" stroke-width="1"/><text class="chip" x="509" y="198" text-anchor="middle">IOKit HID</text><rect x="576.8" y="178" width="116" height="30" rx="15" fill="#6B6FFF" fill-opacity="0.16" stroke="url(#rim)" stroke-width="1"/><text class="chip" x="635" y="198" text-anchor="middle">HID++ 2.0</text><rect x="703.1999999999999" y="178" width="126" height="30" rx="15" fill="#4285FF" fill-opacity="0.16" stroke="url(#rim)" stroke-width="1"/><text class="chip" x="766" y="198" text-anchor="middle">Core Audio</text>
+</svg>
