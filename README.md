@@ -43,11 +43,7 @@ small menu bar app for my EvoFox Ronin keyboard and Logitech G502 mouse.
 - No network code at all, 83 unit tests, CI on every push.
 - Next up: macros and button mapping.
 
-**Working on**<br>
-**app** `Swift 6` `SwiftUI` `AppKit` `Liquid Glass` `SwiftPM` `XCTest`<br>
-**hardware** `IOKit HID` `HID++ 2.0` `HID LampArray` `report descriptors`<br>
-**sound** `Core Audio` `Accelerate / vDSP`<br>
-**shipping** `Git` `GitHub Actions` `code signing` `Make`
+**Working on** `Swift` `SwiftUI` `AppKit` `IOKit HID` `Core Audio` `GitHub Actions`
 
 ### <img src="assets/icons/coffee.svg" width="22" height="22" align="top"> Support
 
