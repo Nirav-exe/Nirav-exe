@@ -7,7 +7,7 @@
 
 ---
 
-### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building
+### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
 
 <a href="https://github.com/Nirav-exe/kursor"><img src="assets/kursor-card.svg" alt="Kursor: one native Mac app for a gaming keyboard and mouse" width="100%"></a>
 
@@ -20,17 +20,34 @@ small menu bar app for my EvoFox Ronin keyboard and Logitech G502 mouse.
 - No network code at all, 83 unit tests, CI on every push.
 - Next up: macros and button mapping.
 
-### <img src="assets/icons/scroll.svg" width="22" height="22" align="top"> Built
-
-**[nirav.blog](https://nirav.blog)**: my blog. It's built and finished, and it's where I write about what I'm
-building and learning.
-
-### <img src="assets/icons/stack.svg" width="22" height="22" align="top"> What I reach for
-
-**apple** `Swift` `SwiftUI` `AppKit` `Liquid Glass` `SwiftPM` `XCTest`<br>
+**Built with**<br>
+**app** `Swift 6` `SwiftUI` `AppKit` `Liquid Glass` `SwiftPM` `XCTest`<br>
 **hardware** `IOKit HID` `HID++ 2.0` `HID LampArray` `report descriptors`<br>
 **sound** `Core Audio` `Accelerate / vDSP`<br>
 **shipping** `Git` `GitHub Actions` `code signing` `Make`
+
+### <img src="assets/icons/scroll.svg" width="22" height="22" align="top"> Built: nirav.blog
+
+**[nirav.blog](https://nirav.blog)** is my blog, and it's finished. It's where I write down things I learned while
+figuring it all out. So far: how I started editing in DaVinci Resolve at 19, a year of content moderation work, and my
+review of the iPhone 17 and its A19 chip. The code stays private, so here's how it works.
+
+- **Hugo, with my own theme.** No ready-made theme: every page layout is my own Hugo template. A post is a Markdown
+  file with a title, a summary, a category, a stamp like "5 min read" and a cover image.
+- **Posts as index cards.** The home page shows each post as a numbered card, like `DVR-001`, in its category's
+  colour. Tabs filter by category, and a button sorts by oldest, newest or A to Z.
+- **Liquid Glass in a browser.** The header keeps a live copy of the page and bends it through an SVG filter, so it
+  looks like Apple's glass tab bar. Press a tab and a glass lens lifts up and slides under your finger, with colours
+  splitting at its edge. On phones you can drag the whole bar to the top or bottom of the screen and it springs into place.
+  This part took the most work.
+- **Kind to slow phones.** A phone with 2 GB of memory or less, or one that scrolls the page at under about 22 frames a
+  second, gets a lighter version without the live glass.
+- **Small touches.** Dark and light themes that load without a flash, a header that tucks away when you stop moving,
+  and an easter egg if you click my name.
+- **Static and locked down.** Cloudflare Pages publishes it from GitHub on every push. Strict security headers (a
+  content security policy, HSTS, no framing) and no framework: about 700 lines of plain JavaScript and 650 of CSS.
+
+**Built with** `Hugo` `Go templates` `Markdown` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
 
 ### <img src="assets/icons/shield.svg" width="22" height="22" align="top"> How I build
 
