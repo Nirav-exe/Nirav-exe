@@ -9,24 +9,16 @@ things of my own: a blog to write down what I learn, and working on a Mac app fo
 
 ### <img src="assets/icons/scroll.svg" width="22" height="22" align="top"> Built: nirav.blog
 
-**[nirav.blog](https://nirav.blog)** is my blog, and it's finished. It's where I write down things I learned while
-figuring it all out. So far: how I started editing in DaVinci Resolve at 19, a year of content moderation work, and my
-review of the iPhone 17 and its A19 chip. The code stays private, so here's how it works.
+**[nirav.blog](https://nirav.blog)** is my finished blog, where I write about what I've learned. It has three posts
+so far: getting started with video editing in DaVinci Resolve, a year of content moderation, and an iPhone 17 review.
 
-- **Hugo, with my own theme.** No ready-made theme: every page layout is my own Hugo template. A post is a Markdown
-  file with a title, a summary, a category, a stamp like "5 min read" and a cover image.
-- **Posts as index cards.** The home page shows each post as a numbered card, like `DVR-001`, in its category's
-  colour. Tabs filter by category, and a button sorts by oldest, newest or A to Z.
-- **Liquid Glass in a browser.** The header keeps a live copy of the page and bends it through an SVG filter, so it
-  looks like Apple's glass tab bar. Press a tab and a glass lens lifts up and slides under your finger, with colours
-  splitting at its edge. On phones you can drag the whole bar to the top or bottom of the screen and it springs into place.
-  This part took the most work.
-- **Kind to slow phones.** A phone with 2 GB of memory or less, or one that scrolls the page at under about 22 frames a
-  second, gets a lighter version without the live glass.
-- **Small touches.** Dark and light themes that load without a flash, a header that tucks away when you stop moving,
-  and an easter egg if you click my name.
-- **Static and locked down.** Cloudflare Pages publishes it from GitHub on every push. Strict security headers (a
-  content security policy, HSTS, no framing).
+The code is private, so here's a quick look at how it works:
+
+- Built with Hugo and my own design. Each post is a simple Markdown file.
+- Posts show up as cards that you can filter by topic and sort.
+- The menu bar looks like Apple's Liquid Glass, and on phones you can drag it to the top or bottom.
+- Slower phones get a lighter version, so it stays smooth.
+- It goes live on Cloudflare Pages every time I push to GitHub.
 
 **Built with** `Hugo` `Go templates` `HTML` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
 
