@@ -7,7 +7,9 @@ things of my own: a blog to write down what I learn, a coffee website with real 
 
 ---
 
-### <img src="assets/icons/scroll.svg" width="22" height="22" align="top"> Built: nirav.blog
+### Built
+
+#### nirav.blog
 
 **[nirav.blog](https://nirav.blog)** is my finished blog, where I write about what I've learned. It has three posts
 so far: getting started with video editing in DaVinci Resolve, a year of content moderation, and an iPhone 17 review.
@@ -22,7 +24,7 @@ The code is private, so here's a quick look at how it works:
 
 **Built with** `Hugo` `Go templates` `HTML` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
 
-### <img src="assets/icons/bean.svg" width="22" height="22" align="top"> Built: Kuppa, a coffee website
+#### Kuppa, a coffee website
 
 <a href="https://github.com/Nirav-exe/coffee-website"><img src="assets/kuppa-logo.svg" alt="Kuppa logo" width="72" height="72"></a>
 
@@ -41,7 +43,7 @@ and logins without writing a server myself, so the coffee guide is the fun part 
 
 **Built with** `Supabase Auth` `supabase-js` `HTML` `CSS` `JavaScript` `SVG`
 
-### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
+### Kursor
 
 <img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72">
 
@@ -55,11 +57,5 @@ small menu bar app for my EvoFox Ronin keyboard and Logitech G502 mouse.
 - Next up: macros and button mapping.
 
 **Working on** `Swift` `SwiftUI` `AppKit` `IOKit HID` `Core Audio` `GitHub Actions`
-
-### <img src="assets/icons/coffee.svg" width="22" height="22" align="top"> Support
-
-If something I made saves you a vendor app, a coffee keeps me building.
-
-<a href="https://buymeacoffee.com/niravniyarb"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 
 <sub>Things I learned, while figuring it all out · <a href="https://nirav.blog">nirav.blog</a></sub>
