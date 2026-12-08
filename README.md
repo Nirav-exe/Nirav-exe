@@ -1,9 +1,9 @@
 ## Nirav Niyaran
 
-Video editor, now learning to build software.
+Third-year Computer Science student who builds web and Mac apps, and edits video in DaVinci Resolve.
 
-I started editing in DaVinci Resolve at 19 and spent a year in content moderation. Recently I started making
-things of my own: a blog to write down what I learn, a coffee website with real sign-up, and a Mac app for my keyboard and mouse.
+Outside class I ship my own projects: a blog built with Hugo, a coffee website with Supabase sign-up, and a native
+Mac app for my keyboard and mouse. Before that, I spent a year in content moderation.
 
 ---
 
