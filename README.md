@@ -32,7 +32,7 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 <img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72">
 
-**Kursor** is one small Mac menu bar app for my gaming keyboard and mouse, replacing their vendor apps.
+**Kursor** is one small Mac menu bar app for Logitech mice and Evision keyboards, replacing their vendor apps. I use it with my Logitech G502 and EvoFox Ronin keyboard.
 
 `Swift` `SwiftUI` `IOKit HID` `Core Audio`
 
