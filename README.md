@@ -3,7 +3,7 @@
 Video editor, now learning to build software.
 
 I started editing in DaVinci Resolve at 19 and spent a year in content moderation. Recently I started making
-things of my own: a blog to write down what I learn, and working on a Mac app for my keyboard and mouse.
+things of my own: a blog to write down what I learn, a coffee website with real sign-up, and a Mac app for my keyboard and mouse.
 
 ---
 
@@ -21,6 +21,20 @@ The code is private, so here's a quick look at how it works:
 - It goes live on Cloudflare Pages every time I push to GitHub.
 
 **Built with** `Hugo` `Go templates` `HTML` `JavaScript` `CSS` `SVG filters` `Cloudflare Pages`
+
+### <img src="assets/icons/bean.svg" width="22" height="22" align="top"> Built: Kuppa, a coffee website
+
+<a href="https://github.com/Nirav-exe/coffee-website"><img src="https://raw.githubusercontent.com/Nirav-exe/coffee-website/main/docs/screenshots/home.jpg" alt="Kuppa coffee website home page" width="100%"></a>
+
+**[Kuppa](https://github.com/Nirav-exe/coffee-website)** is a cozy coffee guide that only opens after you sign up.
+It covers six coffees, four kinds of beans and six coffee machines, all with my own SVG drawings.
+
+- Plain HTML, CSS and JavaScript, no framework.
+- Sign-up and login run on Supabase Auth, with an email confirmation link before you get in.
+- The guide page checks for a logged-in session first and sends everyone else to the login page.
+- Keys stay out of GitHub: only the public key is used in the browser, and the config file is git-ignored.
+
+**Built with** `HTML` `CSS` `JavaScript` `Supabase Auth` `SVG`
 
 ### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
 
