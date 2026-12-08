@@ -14,7 +14,7 @@ so far: getting started with video editing in DaVinci Resolve, a year of content
 
 The code is private, so here's a quick look at how it works:
 
-- Built with Hugo and my own design. Each post is a simple Markdown file.
+- Built with Hugo & claude and my own design. Each post is a simple Markdown file.
 - Posts show up as cards that you can filter by topic and sort.
 - The menu bar looks like Apple's Liquid Glass, and on phones you can drag it to the top or bottom.
 - Slower phones get a lighter version, so it stays smooth.
