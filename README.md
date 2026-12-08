@@ -6,7 +6,7 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 ### Built :
 
-#### nirav.blog
+#### 1) nirav.blog
 
 <a href="https://nirav.blog"><img src="assets/nirav-blog-logo.svg" alt="nirav.blog logo" width="72" height="72"></a>
 
@@ -14,7 +14,7 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 `Hugo` `HTML` `CSS` `JavaScript` `Cloudflare Pages`
 
-#### Kuppa, a coffee website
+#### 2) Kuppa, a coffee website
 
 <a href="https://github.com/Nirav-exe/coffee-website"><img src="assets/kuppa-logo.svg" alt="Kuppa logo" width="72" height="72"></a>
 
