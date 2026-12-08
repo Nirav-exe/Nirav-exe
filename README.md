@@ -1,9 +1,6 @@
 ## Nirav Niyaran
 
-Third-year Computer Science student who builds web and Mac apps, and edits video in DaVinci Resolve.
-
-Outside class I ship my own projects: a blog built with Hugo, a coffee website with Supabase sign-up, and a native
-Mac app for my keyboard and mouse. Before that, I spent a year in content moderation.
+Hey, I'm Nirav 👋  CS student who spends free time building apps and editing videos. Currently exploring Backend, Supabase and macOS development.
 
 ---
 
