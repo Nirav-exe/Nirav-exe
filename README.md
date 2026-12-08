@@ -7,7 +7,7 @@ things of my own: a blog to write down what I learn, a coffee website with real 
 
 ---
 
-### Built
+### Built :
 
 #### nirav.blog
 
@@ -29,7 +29,7 @@ things of my own: a blog to write down what I learn, a coffee website with real 
 
 ---
 
-### Working on
+### Working on :
 
 #### Kursor
 
