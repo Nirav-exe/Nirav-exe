@@ -24,17 +24,19 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 `Supabase Auth` `HTML` `CSS` `JavaScript`
 
+#### 3) Kursor
+
+<a href="https://github.com/Nirav-exe/kursor"><img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72"></a>
+
+**[Kursor](https://github.com/Nirav-exe/kursor)** is one small Mac menu bar app for Logitech mice and Evision keyboards, replacing their vendor apps. I use it with my Logitech G502 and EvoFox Ronin keyboard. [Download v1.0](https://github.com/Nirav-exe/kursor/releases/latest)
+
+`Swift` `SwiftUI` `IOKit HID` `Core Audio`
+
 ---
 
 ### Working on :
 
-#### Kursor
-
-<img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72">
-
-**Kursor** is one small Mac menu bar app for Logitech mice and Evision keyboards, replacing their vendor apps. I use it with my Logitech G502 and EvoFox Ronin keyboard.
-
-`Swift` `SwiftUI` `IOKit HID` `Core Audio`
+Adding **macros** to **Kursor**.
 
 ---
 
