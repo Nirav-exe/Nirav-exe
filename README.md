@@ -25,6 +25,8 @@ things of my own: a blog to write down what I learn, a coffee website with real 
 
 `Supabase Auth` `HTML` `CSS` `JavaScript`
 
+---
+
 ### Working on
 
 #### Kursor
