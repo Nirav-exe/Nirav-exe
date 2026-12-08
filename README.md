@@ -29,12 +29,17 @@ The code is private, so here's a quick look at how it works:
 **[Kuppa](https://github.com/Nirav-exe/coffee-website)** is a cozy coffee guide that only opens after you sign up.
 It covers six coffees, four kinds of beans and six coffee machines, all with my own SVG drawings.
 
+I made it mainly to try **Supabase**. I wanted to learn how a real backend handles sign-up, email confirmation
+and logins without writing a server myself, so the coffee guide is the fun part and Supabase is the point.
+
+<a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"></a>
+
 - Plain HTML, CSS and JavaScript, no framework.
 - Sign-up and login run on Supabase Auth, with an email confirmation link before you get in.
 - The guide page checks for a logged-in session first and sends everyone else to the login page.
 - Keys stay out of GitHub: only the public key is used in the browser.
 
-**Built with** `HTML` `CSS` `JavaScript` `Supabase Auth` `SVG`
+**Built with** `Supabase Auth` `supabase-js` `HTML` `CSS` `JavaScript` `SVG`
 
 ### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
 
