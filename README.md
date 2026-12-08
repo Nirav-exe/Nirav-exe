@@ -24,7 +24,7 @@ The code is private, so here's a quick look at how it works:
 
 ### <img src="assets/icons/bean.svg" width="22" height="22" align="top"> Built: Kuppa, a coffee website
 
-<a href="https://github.com/Nirav-exe/coffee-website"><img src="https://raw.githubusercontent.com/Nirav-exe/coffee-website/main/docs/screenshots/home.jpg" alt="Kuppa coffee website home page" width="100%"></a>
+<a href="https://github.com/Nirav-exe/coffee-website"><img src="assets/kuppa-logo.svg" alt="Kuppa logo" width="72" height="72"></a>
 
 **[Kuppa](https://github.com/Nirav-exe/coffee-website)** is a cozy coffee guide that only opens after you sign up.
 It covers six coffees, four kinds of beans and six coffee machines, all with my own SVG drawings.
