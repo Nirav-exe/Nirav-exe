@@ -32,7 +32,7 @@ It covers six coffees, four kinds of beans and six coffee machines, all with my 
 - Plain HTML, CSS and JavaScript, no framework.
 - Sign-up and login run on Supabase Auth, with an email confirmation link before you get in.
 - The guide page checks for a logged-in session first and sends everyone else to the login page.
-- Keys stay out of GitHub: only the public key is used in the browser, and the config file is git-ignored.
+- Keys stay out of GitHub: only the public key is used in the browser.
 
 **Built with** `HTML` `CSS` `JavaScript` `Supabase Auth` `SVG`
 
