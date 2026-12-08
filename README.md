@@ -43,7 +43,9 @@ and logins without writing a server myself, so the coffee guide is the fun part 
 
 **Built with** `Supabase Auth` `supabase-js` `HTML` `CSS` `JavaScript` `SVG`
 
-### Kursor
+### Working on
+
+#### Kursor
 
 <img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72">
 
