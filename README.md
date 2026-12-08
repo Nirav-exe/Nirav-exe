@@ -43,7 +43,7 @@ and logins without writing a server myself, so the coffee guide is the fun part 
 
 ### <img src="assets/icons/spark.svg" width="22" height="22" align="top"> Now building: Kursor
 
-<img src="assets/kursor-card.svg" alt="Kursor: one native Mac app for a gaming keyboard and mouse" width="100%">
+<img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72">
 
 **Kursor** replaces Logitech G HUB and a Windows-only keyboard app with one
 small menu bar app for my EvoFox Ronin keyboard and Logitech G502 mouse.
