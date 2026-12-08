@@ -11,6 +11,8 @@ things of my own: a blog to write down what I learn, a coffee website with real 
 
 #### nirav.blog
 
+<a href="https://nirav.blog"><img src="assets/nirav-blog-logo.svg" alt="nirav.blog logo" width="72" height="72"></a>
+
 **[nirav.blog](https://nirav.blog)** is my blog, where I write about what I've learned. Made with Hugo and my own design.
 
 `Hugo` `HTML` `CSS` `JavaScript` `Cloudflare Pages`
