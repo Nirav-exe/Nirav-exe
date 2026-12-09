@@ -10,7 +10,7 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 <a href="https://nirav.blog"><img src="assets/nirav-blog-logo.svg" alt="nirav.blog logo" width="72" height="72"></a>
 
-**[nirav.blog](https://nirav.blog)** is my blog, where I write about what I've learned. Made with Hugo and my own design.
+**[nirav.blog](https://nirav.blog)** is my blog, where I write about what I've learned. Made with Hugo framework, claude and my own design.
 
 `Hugo` `HTML` `CSS` `JavaScript` `Cloudflare Pages`
 
