@@ -14,7 +14,7 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 `Hugo` `HTML` `CSS` `JavaScript` `Cloudflare Pages`
 
-#### 2) Kuppa, a coffee website
+#### 2) Kuppa, a coffee website runs on localhost.
 
 <a href="https://github.com/Nirav-exe/coffee-website"><img src="assets/kuppa-logo.svg" alt="Kuppa logo" width="72" height="72"></a>
 
