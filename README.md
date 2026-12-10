@@ -28,7 +28,7 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 <a href="https://github.com/Nirav-exe/kursor"><img src="assets/kursor-logo.svg" alt="Kursor logo" width="72" height="72"></a>
 
-**[Kursor](https://github.com/Nirav-exe/kursor)** is one small Mac menu bar app for Logitech mice and Evision keyboards, replacing their vendor apps. I use it with my Logitech G502 and EvoFox Ronin keyboard. [Download v1.0.1](https://github.com/Nirav-exe/kursor/releases/latest)
+**[Kursor](https://github.com/Nirav-exe/kursor)** is one small Mac menu bar app for Logitech mice, Evision keyboards and Dynamic Lighting devices, replacing their vendor apps. One profile switches lighting and DPI on both devices, and the lights can follow your music. I use it with my Logitech G502 and EvoFox Ronin keyboard. [Download v1.0.1](https://github.com/Nirav-exe/kursor/releases/latest)
 
 `Swift` `SwiftUI` `IOKit HID` `Core Audio`
 
