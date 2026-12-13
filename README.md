@@ -36,7 +36,21 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 ### Working on :
 
-Adding **macros** to **Kursor**.
+#### Cadence (in progress)
+
+<img src="assets/cadence-logo.svg" alt="Cadence logo" width="72" height="72">
+
+**Cadence** is a posture and focus monitor for Mac that uses AirPods head tracking (`CMHeadphoneMotionManager`). It's planned as a native menu bar app for macOS 14+, with the posture and focus engine in a separate cross-platform Swift package. Still in early planning.
+
+- **Posture:** catches forward head tilt (tech neck) and long slouching, with baseline calibration and low-pass filtering to ignore jitter
+- **Focus:** tracks looking away, fidgeting vs stillness, and scores deep-work sessions
+- **Gentle nudges:** a soft AirPods chime, a quiet reminder, or an optional screen blur that slowly builds up
+- **Summaries:** session recaps and a daily scorecard
+- Pauses on its own when you take your AirPods out
+
+`Swift` `SwiftUI` `Core Motion` `Swift Charts`
+
+Also adding **macros** to **Kursor**.
 
 ---
 
