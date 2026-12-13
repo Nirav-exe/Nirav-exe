@@ -50,8 +50,6 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps and editing v
 
 `Swift` `SwiftUI` `Core Motion` `Swift Charts`
 
-Also adding **macros** to **Kursor**.
-
 ---
 
 <sub>Things I learned, while figuring it all out · <a href="https://nirav.blog">nirav.blog</a></sub>
