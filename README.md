@@ -1,6 +1,6 @@
 ## Nirav Niyaran
 
-Hey, I'm Nirav 👋  CS student who spends free time building apps and editing and learning new sorta things.
+Hey, I'm Nirav 👋  CS student who spends free time building apps, editing and learning new sorta things.
 
 ---
 
