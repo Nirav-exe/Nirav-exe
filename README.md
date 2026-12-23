@@ -1,6 +1,6 @@
 ## Nirav Niyaran
 
-Hey, I'm Nirav 👋  CS student who spends free time building apps and editing videos. Currently exploring Backend, Supabase and macOS development.
+Hey, I'm Nirav 👋  CS student who spends free time building apps and editing and learning new sorta things.
 
 ---
 
