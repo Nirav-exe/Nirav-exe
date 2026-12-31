@@ -32,6 +32,14 @@ Hey, I'm Nirav 👋  CS student who spends free time building apps, editing and 
 
 `Swift` `SwiftUI` `IOKit HID` `Core Audio`
 
+#### 4) Pizzion
+
+<a href="https://www.roblox.com/games/83373444386839/Pizzion-Creepy-Night-Shift"><img src="assets/pizzion-icon.png" alt="Pizzion icon" width="72" height="72"></a>
+
+**[Pizzion: Creepy Night Shift](https://www.roblox.com/games/83373444386839/Pizzion-Creepy-Night-Shift)** is a pizza-making horror game on Roblox for 1 or 2 players. You bake until 6 AM, check every customer at the counter and on the camera, and slam the shutter on anyone who isn't quite human. Developed with AI, using **Claude**.
+
+`Roblox Studio` `Luau` `Blender` `Claude`
+
 ---
 
 <sub>Things I learned, while figuring it all out · <a href="https://nirav.blog">nirav.blog</a></sub>
